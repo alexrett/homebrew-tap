@@ -19,5 +19,6 @@ brew tap alexrett/tap
 | [SimpleShot](https://github.com/alexrett/simpleshot) | `brew install --cask alexrett/tap/simpleshot` | Wrap screenshots in gradient backgrounds |
 | [SWM](https://github.com/alexrett/simple-window-manager) | `brew install --cask alexrett/tap/swm` | Simple, opinionated window manager |
 | [Window Burn](https://github.com/alexrett/window-burn) | `brew install --cask alexrett/tap/window-burn` | Burn windows away with Beryl-inspired Metal effects |
+| [Washi](https://github.com/alexrett/washi) | `brew install --cask alexrett/tap/washi` | Native WYSIWYG Markdown editor |
 
 All apps are native macOS, signed and notarized with Apple Developer ID.
