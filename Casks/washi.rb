@@ -1,6 +1,6 @@
 cask "washi" do
-  version "1.7.1"
-  sha256 "b53b15fc1cddec37a7676e6c70128e143cd2e0d02951826ba2e27405ab0caa09"
+  version "1.7.2"
+  sha256 "de765250ced65ced522cc0485422102369eadfac7dee7a635d4f8618b380829d"
 
   url "https://github.com/alexrett/washi/releases/download/v#{version}/Washi.dmg"
   name "Washi"
